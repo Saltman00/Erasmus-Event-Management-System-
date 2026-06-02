@@ -1,7 +1,3 @@
-Here is a detailed and professional `README.md` in English, completely based on the actual content of your project report and SQL script. I have removed any mention of R or unrelated technologies, focusing strictly on your MySQL database implementation for the Erasmus Event Management System.
-
----
-
 # Erasmus Event Management System 🌍🎓
 
 **University of Minho** | BSc in Computer Science (Licenciatura em Ciências da Computação)
